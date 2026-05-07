@@ -1,0 +1,21 @@
+# Virtual Environment
+Lib/
+Include/
+Scripts/
+etc/
+pyvenv.cfg
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Streamlit Cache
+.streamlit/
+
+# VS Code
+.vscode/
+
+share/
